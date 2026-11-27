@@ -65,7 +65,9 @@ Project Clair
 
 ## Manuscripts undergoing review
 
-- **Governed Experience Reuse in a Local-First Cognitive Agent** (Blake Hilton, 2026), version 0.1, technical preprint draft. [Read the review copy](https://github.com/bhilton114/Clair_v.3/blob/docs/clair-v4-public-overview-20261012/research/2026-governed-experience-reuse.md). It is on a review branch; it is **not** yet a stable versioned release, peer-reviewed work, or DOI-registered publication.
+- **Governed Experience Reuse in a Local-First Cognitive Agent** (Blake Hilton, 2026), version 0.1, technical preprint draft. [Read the review copy](https://github.com/bhilton114/Clair_v.3/blob/main/research/2026-governed-experience-reuse.md). The V3 archive hosts the author’s draft on its default branch. The manuscript reports preliminary local results and awaits independent reproduction.
+
+The [V3.9 research index](https://github.com/bhilton114/Project-Clair-v3.9/tree/main/research) also lists the August 2026 state-continuity manuscript.
 
 ## Research navigation and publication integrity
 

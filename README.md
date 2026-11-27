@@ -17,7 +17,7 @@ Project Clair is an independent research project developed by **Blake Hilton**. 
 | [Research and papers](research/README.md) | Research notes, manuscript status, publication links |
 | [Development stages](docs/PROJECT_STAGES.md) | One timeline linking the historical V3 and V3.9 repositories |
 | [Roadmap](ROADMAP.md) | Current engineering and research priorities |
-| [Documentation map](docs/SITE_MAP.md) | Quick navigation by audience |
+| [Documentation map](docs/SITE_MAP.md) | Architecture guides, research papers, examples and historical records |
 | [Security and disclosure](SECURITY.md) | Responsible reporting and limits of public details |
 
 ## The research thesis
