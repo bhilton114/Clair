@@ -44,3 +44,26 @@ Clair V4 should currently be described as a working local-first cognitive AI res
 - A targeted Experience Engine authority-boundary regression reported 20/20 passing checks against rejected, disputed, blocked, conflicting and otherwise excluded evidence paths, with expected fallbacks preserved.
 
 These checkpoints do not establish broad APK compatibility, internet-facing deployment readiness, complete experience learning, or overall system correctness. The APK workflow and expanded validation remain experimental.
+
+## Project Clair — Engineering Milestone: November 29, 2026
+
+Project Clair has successfully demonstrated bounded, persistent end-to-end procedural learning without model-weight retraining.
+
+During controlled live testing, Clair demonstrated the ability to:
+
+- Recognize previously unknown knowledge.
+- Acquire and retain a user-supplied procedure.
+- Apply acquired knowledge to unfamiliar problems.
+- Retrieve knowledge across independent conversations.
+- Preserve knowledge through complete process termination and reconstruction.
+- Reject unsupported requests involving unknown procedures.
+
+A memory retrieval interference defect was reproduced and addressed in an isolated engineering candidate.
+
+**Verification results:**
+- 673 Python source files integrity-verified.
+- 35/35 factual authority regression tests passed.
+- 3/3 post-restart qualification controls passed.
+- Engineering checkpoint and backup integrity verified.
+
+These results establish bounded persistent procedural learning within a defined problem family. Broader learning capabilities, independent replication, extended scalability testing and production qualification remain ongoing research objectives.
