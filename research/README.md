@@ -75,3 +75,7 @@ The [V3.9 research index](https://github.com/bhilton114/Project-Clair-v3.9/tree/
 - [Public documentation map](../docs/SITE_MAP.md) provides a single starting point for technical reviewers.
 - **Authorship and publication verification:** An earlier project README lists *Beyond Memory: A Transactional Continuity Kernel for Long-Lived AI Agents*. Verify the original publication's authorship and identifier independently before adding it to an ORCID record.
 - For ORCID, prefer a reviewed, released manuscript with a stable public URL and, where available, an archive DOI.
+
+## December 2026 — V5 research update
+
+[Project Clair V5: research progress supplement](https://github.com/bhilton114/Clair/blob/7750c688b73af908fb86bd74906c103cf023c84f/research/papers/2026-12-01/README.md) records the subsequent developer-qualified engineering milestone, including bounded persistent procedural reuse without model-weight retraining, authenticated runtime execution and cold-restart retention. This is a documentation-only research update, not a release of the active source or independently replicated results. The historical findings above retain their original evidence cutoffs.
