@@ -1,6 +1,6 @@
 # Clair V4 Public Status
 
-**Status date: October 2026**
+**V4 deployment and procedural-learning record · October–November 2026.** Later milestones are documented in the [V5 supplement](research/papers/2026-12-01/README.md) and [December learning trials](research/2026-12-04-learning-trials.md).
 
 This page summarizes what can be stated publicly about Clair V4 without exposing private implementation details.
 
@@ -16,7 +16,7 @@ This page summarizes what can be stated publicly about Clair V4 without exposing
 - local language-model assistance demonstrated through Clair's bounded tool layer
 - model output preserved as non-authoritative candidate material
 
-## Current Work
+## Work open at the October checkpoint
 
 - completing a narrow local-inference network boundary
 - integrating local model access into the shared runtime without weakening existing resource controls
@@ -35,7 +35,7 @@ The following are not claimed yet:
 - Full-profile cross-machine validation
 - complete elimination of hallucination
 
-Clair V4 should currently be described as a working local-first cognitive AI research prototype with cross-machine deployment evidence and governed tool/model integration under active validation.
+At the October checkpoint, Clair V4 was a working local-first cognitive AI research prototype with cross-machine deployment evidence and governed tool/model integration under active validation.
 
 ## October 9, 2026: Local-Network and Experience Checkpoints
 

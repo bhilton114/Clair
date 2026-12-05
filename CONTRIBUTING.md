@@ -19,7 +19,7 @@ Appropriate public contributions include:
 
 Do not submit:
 
-- private source code from the active V4 system
+- private source code from the active Clair system
 - credentials, tokens, keys, or deployment secrets
 - internal control rules, thresholds, or guard values
 - unpublished security mechanisms

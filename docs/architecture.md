@@ -1,6 +1,6 @@
 # Architecture Overview
 
-Clair V4 is a local-first cognitive AI research system built around separation of responsibilities and explicit governance.
+Clair is a local-first cognitive AI research system built around separation of responsibilities and explicit governance.
 
 This public document intentionally describes the architecture at a high level. Internal implementation details, control logic, security boundaries, private evaluation fixtures, and proprietary integration methods are not published here.
 
@@ -33,4 +33,4 @@ Language models can be used as bounded resources. Their outputs are treated as c
 
 ## Public Scope
 
-The public repository documents research goals, verified milestones, and architecture principles. It does not publish the full V4 implementation or private operational details.
+The public repository documents research goals, verified milestones, and architecture principles. It does not publish the full runtime implementation or private operational details.

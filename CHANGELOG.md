@@ -2,6 +2,16 @@
 
 Public milestones for Project Clair are documented here.
 
+## December 4, 2026 · Learning trials
+
+- Reported 128/128 held-out predictions after reopening 64 rule records in a fresh process. The transfer trial rejected 64/64 changed laws.
+- Published the history-versus-fresh comparison, including the uniform control where prior experience increased the work.
+- Recorded the retained-calculation trial separately from the subsequent full HTTP trial, which stopped before startup. [Trial results](research/2026-12-04-learning-trials.md)
+
+## December 1, 2026 · V5 engineering checkpoint
+
+- Documented bounded procedural reuse without model-weight retraining, authenticated runtime execution, cold-restart retention, and source and archive integrity checks. [Research supplement](research/papers/2026-12-01/README.md)
+
 ## [0.4.0] - 2026-10-05
 
 ### Public Milestones

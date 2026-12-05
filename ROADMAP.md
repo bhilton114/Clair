@@ -1,10 +1,18 @@
 # Clair Roadmap
 
-A public roadmap for the continued development and evaluation of Clair V4.
+## Evaluation priorities · December 4, 2026
 
-This roadmap intentionally describes goals at a high level. Internal control logic, exact security mechanisms, thresholds, private test fixtures, and proprietary implementation details are not published.
+| Research question | Evidence needed next |
+| --- | --- |
+| Can the live server reuse an approved observation after a restart? | Complete the authenticated HTTP learner and untaught-control trial. Record baseline abstentions, answers after teaching, answers after restart, and unsupported requests withheld. The December 4 attempt stopped before server startup. |
+| When does prior experience help? | Repeat held-out comparisons across recurring and changed conditions. Report accuracy and probes per encounter for both the history and fresh learners. |
+| Does procedural learning transfer beyond the tested families? | Compare a taught learner with an untaught control on unfamiliar tasks, including cases with insufficient evidence. |
+| Can another evaluator reproduce the results? | Compare independent results against the developer-reported procedure, controls, and metrics. |
 
-## Current Milestone: Clair V4
+The [December 4 trial report](research/2026-12-04-learning-trials.md) records the measured baseline. The [December 1 supplement](research/papers/2026-12-01/README.md) covers the earlier procedural-learning and runtime-continuity checkpoint. The checklist below records the scope and priorities of the earlier V4 deployment effort.
+
+
+## October 2026 V4 planning record
 
 ### Verified
 
@@ -16,7 +24,7 @@ This roadmap intentionally describes goals at a high level. Internal control log
 - bounded local language-model assistance demonstrated
 - public documentation updated for the V4 milestone
 
-## Immediate Priorities
+### Priorities recorded at the V4 checkpoint
 
 1. complete controlled local model integration
 2. preserve existing resource and security boundaries

@@ -2,6 +2,6 @@
 
 The source material in this public repository represents earlier public development stages of Project Clair.
 
-It is not the complete Clair V4 source tree.
+It is not the complete Clair source tree.
 
-The active V4 implementation, internal governance logic, private security controls, evaluation fixtures, and proprietary control mechanisms are intentionally not published here.
+The active Clair implementation, internal governance logic, private security controls, evaluation fixtures, and proprietary control mechanisms are intentionally not published here.

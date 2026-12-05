@@ -1,5 +1,7 @@
 # Clair: What Happens When the LLM Is No Longer the AI?
 
+This note records the V4 research stage. Later developer-run evaluations cover [persistent procedural learning](../research/papers/2026-12-01/README.md) and [rule revision and transfer](../research/2026-12-04-learning-trials.md).
+
 Most modern AI agents place a language model at the center of the system.
 
 The model interprets the task, selects tools, reasons over results, and ultimately decides what to answer.

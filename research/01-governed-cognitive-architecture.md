@@ -1,5 +1,7 @@
 # Governed Cognitive Architecture
 
+This note records the V4 research stage. Later developer-run evaluations cover [persistent procedural learning](../research/papers/2026-12-01/README.md) and [rule revision and transfer](../research/2026-12-04-learning-trials.md).
+
 **Project Clair Working Paper**
 
 **Author:** Blake Hilton  

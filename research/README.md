@@ -6,11 +6,11 @@
 
 ## October 2026 full-text research manuscripts
 
-The current public working manuscript collection has **six versioned papers** with individual citation URLs and BibTeX entries. **[Browse the collection](papers/2026-10-13/README.md)**. These are not peer-reviewed papers or arXiv publications; the index explains the evidence status and pending evaluations.
+The October working manuscript collection has **six versioned papers** with individual citation URLs and BibTeX entries. **[Browse the collection](papers/2026-10-13/README.md)**. These are not peer-reviewed papers or arXiv publications; the index explains the evidence status and pending evaluations.
 
 This directory collects public, non-sensitive research material from Project Clair.
 
-The documents here describe the ideas, architecture, and validation evidence behind the project without publishing the active Clair V4 source tree, private tests, exact thresholds, security-sensitive controls, or proprietary implementation seams.
+The documents here describe the ideas, architecture, and validation evidence behind the project without publishing the active Clair source tree, private tests, exact thresholds, security-sensitive controls, or proprietary implementation seams.
 
 ## Working Papers and Research Notes
 
@@ -26,7 +26,7 @@ The documents here describe the ideas, architecture, and validation evidence beh
 4. [What Happens When the LLM Is No Longer the AI?](../docs/RESEARCH_NOTE.md)  
    A concise introduction to the central architectural question behind Project Clair.
 
-## Current Evidence
+## V4 deployment evidence
 
 Publicly described Clair V4 validation includes:
 
@@ -54,7 +54,7 @@ Project Clair deliberately separates public research claims from private impleme
 
 Not published here:
 
-- active Clair V4 source
+- active Clair source
 - exact routing and authority logic
 - exact guard values or thresholds
 - private benchmark or regression fixtures

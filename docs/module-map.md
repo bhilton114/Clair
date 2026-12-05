@@ -1,6 +1,6 @@
 # Public Capability Map
 
-Clair V4 is organized into bounded capability areas rather than one monolithic inference process.
+Clair is organized into bounded capability areas rather than one monolithic inference process.
 
 Publicly described areas include:
 

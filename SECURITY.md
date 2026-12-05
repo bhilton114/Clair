@@ -1,6 +1,6 @@
 # Security Policy
 
-Project Clair's active V4 implementation includes private development material that is intentionally not mirrored into this public repository.
+Project Clair's active implementation includes private development material that is intentionally not mirrored into this public repository.
 
 ## Do Not Publish
 
