@@ -1,5 +1,9 @@
 # Project Clair Research
 
+## December 4 learning metrics
+
+[Learning, retention and transfer in Project Clair](2026-12-04-learning-trials.md) reports the cold-restart, rule-revision and transfer trials, the comparison with a fresh learner, and the status of live HTTP evaluation.
+
 ## October 2026 full-text research manuscripts
 
 The current public working manuscript collection has **six versioned papers** with individual citation URLs and BibTeX entries. **[Browse the collection](papers/2026-10-13/README.md)**. These are not peer-reviewed papers or arXiv publications; the index explains the evidence status and pending evaluations.
